@@ -1,1 +1,1 @@
-Welcome to the charts.shilp.me wiki!
+Welcome to charts.shilp.me wiki!
